@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Mi Lista de Tareas</h1>
+
+        <div class="input-container">
+            <input type="text" id="taskInput" placeholder="Escribe una nueva tarea..."
+                onkeypress="if(event.key === 'Enter') addTask()">
+            <button id="addBtn">Agregar</button>
+        </div>
+
+        <ul class="task-list" id="taskList">
+            <div class="empty-state">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 11l3 3L22 4"></path>
+                    <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"></path>
+                </svg>
+                <div>No hay tareas aún. ¡Agrega una para comenzar!</div>
+            </div>
+            <li class="task-item done">
+                <span class="task-text">Adaptación 1</span>
+                <div class="task-actions">
+                    <button class="btn btn-hold" task-id=1>On Hold</button>
+                    <button class="btn btn-delete" task-id=1>Borrar</button>
+                </div>
+            </li>
+            <li class="task-item">
+                <span class="task-text">Adaptación 2</span>
+                <div class="task-actions">
+                    <button class="btn btn-done" task-id=1>Done</button>
+                    <button class="btn btn-delete" task-id=1>Borrar</button>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+<script src="./scripts/script.js"></script>
+
+</html>
